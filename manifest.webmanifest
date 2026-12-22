@@ -1,0 +1,25 @@
+{
+  "name": "Start+",
+  "short_name": "Start+",
+  "description": "Catálogo digital, PDV, estoque e financeiro para qualquer negócio.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#3D1A14",
+  "theme_color": "#3D1A14",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
